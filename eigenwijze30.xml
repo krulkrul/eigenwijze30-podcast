@@ -8,8 +8,8 @@
     <link>https://eigenwijze30.nl</link>
     <language>nl</language>
     <copyright>Copyright 2026 Eigenwijze 30</copyright>
-    <lastBuildDate>Fri, 09 Oct 2026 00:00:03 GMT</lastBuildDate>
-    <pubDate>Fri, 09 Oct 2026 00:00:03 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:13:45 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:13:45 GMT</pubDate>
     <atom:link href="https://krulkrul.github.io/eigenwijze30-podcast/eigenwijze30.xml" rel="self" type="application/rss+xml"/>
     
     <image>
@@ -27,6 +27,126 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
     <itunes:image href="https://krulkrul.github.io/eigenwijze30-podcast/podcast-cover.jpg"/>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 49 (07-12-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 49, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-49.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-49.mp3</guid>
+        <pubDate>Sun, 06 Dec 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-49.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 49, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 48 (30-11-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 48, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-48.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-48.mp3</guid>
+        <pubDate>Sun, 29 Nov 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-48.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 48, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 47 (23-11-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 47, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-47.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-47.mp3</guid>
+        <pubDate>Sun, 22 Nov 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-47.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 47, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 46 (16-11-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 46, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-46.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-46.mp3</guid>
+        <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-46.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 46, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 45 (09-11-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 45, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-45.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-45.mp3</guid>
+        <pubDate>Sun, 08 Nov 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-45.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 45, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 44 (02-11-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 44, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-44.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-44.mp3</guid>
+        <pubDate>Sun, 01 Nov 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-44.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 44, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 43 (26-10-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 43, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-43.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-43.mp3</guid>
+        <pubDate>Sun, 25 Oct 2026 23:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-43.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 43, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 42 (19-10-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 42, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-42.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-42.mp3</guid>
+        <pubDate>Sun, 18 Oct 2026 22:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-42.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 42, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 41 (12-10-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 41, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-41.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-41.mp3</guid>
+        <pubDate>Sun, 11 Oct 2026 22:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-41.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 41, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+        <title>De Eigenwijze 30 - Week 40 (05-10-2026)</title>
+        <description>Eigenwijze 30 uitzending van week 40, 2026</description>
+        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_26-40.mp3</link>
+        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_26-40.mp3</guid>
+        <pubDate>Sun, 04 Oct 2026 22:00:00 GMT</pubDate>
+        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_26-40.mp3" type="audio/mpeg"/>
+        <itunes:author>Eigenwijze 30</itunes:author>
+        <itunes:summary>Eigenwijze 30 uitzending van week 40, 2026</itunes:summary>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
 
     <item>
         <title>De Eigenwijze 30 - Week 39 (28-09-2026)</title>
@@ -1105,126 +1225,6 @@
         <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_25-01.mp3" type="audio/mpeg"/>
         <itunes:author>Eigenwijze 30</itunes:author>
         <itunes:summary>Eigenwijze 30 uitzending van week 1, 2025</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 51 (23-12-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 51, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-51.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-51.mp3</guid>
-        <pubDate>Sun, 22 Dec 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-51.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 51, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 50 (16-12-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 50, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-50.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-50.mp3</guid>
-        <pubDate>Sun, 15 Dec 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-50.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 50, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 49 (09-12-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 49, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-49.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-49.mp3</guid>
-        <pubDate>Sun, 08 Dec 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-49.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 49, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 48 (02-12-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 48, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-48.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-48.mp3</guid>
-        <pubDate>Sun, 01 Dec 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-48.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 48, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 47 (25-11-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 47, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-47.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-47.mp3</guid>
-        <pubDate>Sun, 24 Nov 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-47.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 47, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 46 (18-11-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 46, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-46.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-46.mp3</guid>
-        <pubDate>Sun, 17 Nov 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-46.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 46, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 45 (11-11-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 45, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-45.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-45.mp3</guid>
-        <pubDate>Sun, 10 Nov 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-45.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 45, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 44 (04-11-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 44, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-44.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-44.mp3</guid>
-        <pubDate>Sun, 03 Nov 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-44.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 44, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 43 (28-10-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 43, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-43.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-43.mp3</guid>
-        <pubDate>Sun, 27 Oct 2024 23:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-43.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 43, 2024</itunes:summary>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-
-    <item>
-        <title>De Eigenwijze 30 - Week 42 (21-10-2024)</title>
-        <description>Eigenwijze 30 uitzending van week 42, 2024</description>
-        <link>https://eigenwijze30.nl/mp3/Eigenwijze30_24-42.mp3</link>
-        <guid isPermaLink="true">https://eigenwijze30.nl/mp3/Eigenwijze30_24-42.mp3</guid>
-        <pubDate>Sun, 20 Oct 2024 22:00:00 GMT</pubDate>
-        <enclosure url="https://eigenwijze30.nl/mp3/Eigenwijze30_24-42.mp3" type="audio/mpeg"/>
-        <itunes:author>Eigenwijze 30</itunes:author>
-        <itunes:summary>Eigenwijze 30 uitzending van week 42, 2024</itunes:summary>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
